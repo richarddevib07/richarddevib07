@@ -88,11 +88,12 @@
 ```javascript
 const richard = {
     objetivo: "Desenvolvedor Full Stack",
-    estudando: ["Cibersegurança", "Node.js", "JavaScript"],
+    estudando: ["Cibersegurança", "Node.js", "JavaScript, AWS, SQL,"],
     interesses: [
         "Desenvolvimento Web",
         "Segurança da Informação",
-        "Redes de Computadores"
+        "Games"
+        
     ],
     
 };
@@ -102,7 +103,7 @@ console.log("Construindo o futuro, uma linha de código por vez!");
 
 ---
 
-<!-- CONTATO -->
+
 ### segue lá!
 
 <div align="center">
