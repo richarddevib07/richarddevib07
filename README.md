@@ -88,7 +88,7 @@
 ```javascript
 const richard = {
     objetivo: "Desenvolvedor Full Stack",
-    estudando: ["Cibersegurança", "Node.js", "JavaScript, AWS, SQL,"],
+    estudando: ["Cibersegurança", "Node.js", "JavaScript", "AWS", "SQL"],
     interesses: [
         "Desenvolvimento Web",
         "Segurança da Informação",
