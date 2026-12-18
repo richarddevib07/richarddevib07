@@ -22,7 +22,7 @@ ORIGEM     Recife, PE — Brasil
 ATUAÇÃO    Desenvolvedor Front-End & Back-End
 FORMAÇÃO   Curso Técnico em Cibersegurança
 FOCO       Aplicações Web · APIs em Node.js · Segurança de Aplicações e Redes
-ESTUDANDO  Cibersegurança · Node.js · Java · JavaScript · SQL · AWS
+ESTUDANDO  Cibersegurança · Node.js · Python · JavaScript · SQL · AWS
 ```
 
 ---
@@ -41,7 +41,7 @@ ESTUDANDO  Cibersegurança · Node.js · Java · JavaScript · SQL · AWS
 
 ```txt
 FRONT-END    HTML5 · CSS3 · JavaScript
-BACK-END     Node.js · Java · SQL · APIs REST
+BACK-END     Node.js · Python · SQL · APIs REST
 SEGURANÇA    Cibersegurança · Análise de Senhas · Diagnóstico de Redes
 AMBIENTE     Linux · Git · GitHub · VS Code · AWS (em estudo)
 ```
