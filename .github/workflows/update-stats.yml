@@ -2,7 +2,7 @@ name: Update GitHub Activity SVG
 
 on:
   schedule:
-    - cron: "0 6 * * *"
+    - cron: "23 6 * * *"
   workflow_dispatch:
 
 permissions:
