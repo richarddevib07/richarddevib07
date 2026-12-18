@@ -9,7 +9,7 @@
   &nbsp;&middot;&nbsp;
   <a href="https://instagram.com/r1ch.tech"><code>INSTAGRAM</code></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://zelo-production-aa11a41e.up.railway.app"><code>ZELO</code></a>
+  <a href="https://github.com/richarddevib07?tab=repositories"><code>REPOSITÓRIOS</code></a>
 </p>
 
 ---
@@ -31,10 +31,9 @@ ESTUDANDO  Cibersegurança · Node.js · Java · JavaScript · SQL · AWS
 
 | `#` | Projeto | Descrição | Stack | Acesso |
 | :--- | :--- | :--- | :--- | :--- |
-| `01` | **ZELO — Zelando por Recife** | App comunitário de denúncias cívicas com API e mapa interativo de Recife-PE. | `JavaScript` `API` `Mapas` | [App ao vivo](https://zelo-production-aa11a41e.up.railway.app) |
-| `02` | **CyberScan CLI** | Analisador de força e fragilidades de senhas via terminal com pontuação e relatório. | `Node.js` `JavaScript` `CLI` | [Repositório](https://github.com/richarddevib07/CyberScan-CLI-Analisador-de-Seguran-a) |
-| `03` | **Diagnóstico de Rede** | Ferramenta em JavaScript para verificação e diagnóstico de redes. | `JavaScript` `Redes` | [Repositório](https://github.com/richarddevib07/Diagn-stico-de-Rede) |
-| `04` | **Portfólio Pessoal** | Vitrine web reunindo projetos de Front-End, Back-End e Cibersegurança. | `HTML` `CSS` `JavaScript` | [Site](https://richarddevib07.github.io/portfolio/) · [Código](https://github.com/richarddevib07/portfolio) |
+| `01` | **CyberScan CLI** | Analisador de força e fragilidades de senhas via terminal com pontuação e relatório. | `Node.js` `JavaScript` `CLI` | [Repositório](https://github.com/richarddevib07/CyberScan-CLI-Analisador-de-Seguran-a) |
+| `02` | **Diagnóstico de Rede** | Ferramenta em JavaScript para verificação e diagnóstico de redes. | `JavaScript` `Redes` | [Repositório](https://github.com/richarddevib07/Diagn-stico-de-Rede) |
+| `03` | **Portfólio Pessoal** | Vitrine web reunindo projetos de Front-End, Back-End e Cibersegurança. | `HTML` `CSS` `JavaScript` | [Site](https://richarddevib07.github.io/portfolio/) · [Código](https://github.com/richarddevib07/portfolio) |
 
 ---
 
