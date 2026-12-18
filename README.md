@@ -48,7 +48,15 @@ AMBIENTE     Linux · Git · GitHub · VS Code · AWS (em estudo)
 
 ---
 
-### `04` — CONTATO
+### `04` — ATIVIDADE
+
+<div align="center">
+  <img src="./assets/activity.svg" width="100%" alt="Atividade no GitHub — Calendário isométrico, sequência de commits e gráfico de contribuições" />
+</div>
+
+---
+
+### `05` — CONTATO
 
 | Canal | Endereço |
 | :--- | :--- |

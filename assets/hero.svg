@@ -59,11 +59,11 @@
 
   <!-- Editorial Typography Block (Lower-Left Negative Space) -->
   <g font-family="'Helvetica Neue', Helvetica, Arial, -apple-system, BlinkMacSystemFont, sans-serif">
-    <text x="46" y="302" font-size="10.5" font-weight="600" letter-spacing="2.2" fill="#bdbdbd">BUILD · SECURE</text>
+    <text x="46" y="302" font-size="10.5" font-weight="600" letter-spacing="2.2" fill="#bdbdbd">CONSTRUIR · PROTEGER</text>
 
     <text x="44" y="366" font-size="30" font-weight="700" letter-spacing="-0.4" fill="#f3f3f3">RICHARD MANOEL</text>
 
-    <text x="46" y="394" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#adadad">FRONT-END · BACK-END · CYBERSECURITY</text>
+    <text x="46" y="394" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#adadad">FRONT-END · BACK-END · CIBERSEGURANÇA</text>
 
     <g font-size="11.5" font-weight="400" fill="#cfcfcf">
       <text x="46" y="422">richarddevib07 (dev): Desenvolvedor Front-End e Back-End,</text>
@@ -76,5 +76,5 @@
 
   <!-- Subtle Editorial Index Footer -->
   <line x1="46" y1="526" x2="368" y2="526" stroke="#303030" stroke-width="1"/>
-  <text x="46" y="546" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.6" fill="#6f6f6f">RECIFE, PE // 01 — PROFILE</text>
+  <text x="46" y="546" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.6" fill="#6f6f6f">RECIFE, PE // 01 — PERFIL</text>
 </svg>
