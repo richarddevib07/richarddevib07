@@ -1,137 +1,65 @@
-
-
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:0077FF,100:00D4FF&height=200&section=header&text=Richard%20Manoel&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Desenvolvedor%20Front-End%20%7C%20Cybersecurity&descSize=16&descAlignY=55" width="100%" />
-
+  <img src="./assets/hero.svg" width="100%" alt="Richard Manoel — Desenvolvedor Front-End, Back-End e Cibersegurança" />
 </div>
 
-
-<h2 align="center"> Hello, mundo! Eu sou Richard</h2>
-
 <p align="center">
-  Desenvolvedor Front-End, programação e segurança digital.
-  <br>
-  Atualmente estudando Cibersegurança e desenvolvendo projetos para evoluir minhas habilidades.
+  <a href="https://richarddevib07.github.io/portfolio/"><code>PORTFOLIO</code></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://www.linkedin.com/in/richard-manoel-743585433/"><code>LINKEDIN</code></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://instagram.com/r1ch.tech"><code>INSTAGRAM</code></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://zelo-production-aa11a41e.up.railway.app"><code>ZELO</code></a>
 </p>
 
 ---
 
+### `01` — PERFIL
 
-<img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
-
-### 🚀 Sobre mim
-
-- 💻 Desenvolvedor Front-End
-- 🔐 Estudante de Cibersegurança 
-- 🌐 Desenvolvendo projetos com HTML, CSS e JavaScript
-- ⚙️ Aprendendo desenvolvimento Back-End com Node.js
-- 🛡️ Interessado em segurança de aplicações e redes
-
-
-<br clear="right"/>
-
----
-
-
-### 🛠️ Tecnologias e ferramentas
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,python,git,github,vscode,linux&theme=dark" />
-
-</div>
-
-<br>
-
-<div align="center">
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-</div>
-
----
-
-
-### 📊 GitHub Analytics
-
-
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=richarddevib07&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-
-### 💡 Projetos em destaque
-
-<div align="center">
-
-
-
-</div>
-
-> 🚧 Confira meus repositórios para acompanhar meus projetos e minha evolução como desenvolvedor.
-
----
-
-
-### 🎯 Atualmente focado em
-
-```javascript
-const richard = {
-    objetivo: "Desenvolvedor Full Stack",
-    estudando: ["Cibersegurança", "Node.js", "JavaScript", "AWS", "SQL"],
-    interesses: [
-        "Desenvolvimento Web",
-        "Segurança da Informação",
-        "Games"
-        
-    ],
-    
-};
-
-console.log("Construindo o futuro, uma linha de código por vez!");
+```txt
+NOME       Richard Manoel (19)
+ORIGEM     Recife, PE — Brasil
+ATUAÇÃO    Desenvolvedor Front-End & Back-End
+FORMAÇÃO   Curso Técnico em Cibersegurança
+FOCO       Aplicações Web · APIs em Node.js · Segurança de Aplicações e Redes
+ESTUDANDO  Cibersegurança · Node.js · JavaScript · Python · SQL · AWS
 ```
 
 ---
 
+### `02` — PROJETOS SELECIONADOS
 
-### segue lá!
-
-<div align="center">
-
-<a href="https://github.com/richarddevib07">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/in/richard-manoel-743585433/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-</div>
+| `#` | Projeto | Descrição | Stack | Acesso |
+| :--- | :--- | :--- | :--- | :--- |
+| `01` | **ZELO — Zelando por Recife** | App comunitário de denúncias cívicas com API e mapa interativo de Recife-PE. | `JavaScript` `API` `Mapas` | [App ao vivo](https://zelo-production-aa11a41e.up.railway.app) |
+| `02` | **CyberScan CLI** | Analisador de força e fragilidades de senhas via terminal com pontuação e relatório. | `Node.js` `JavaScript` `CLI` | [Repositório](https://github.com/richarddevib07/CyberScan-CLI-Analisador-de-Seguran-a) |
+| `03` | **Diagnóstico de Rede** | Ferramenta em JavaScript para verificação e diagnóstico de redes. | `JavaScript` `Redes` | [Repositório](https://github.com/richarddevib07/Diagn-stico-de-Rede) |
+| `04` | **Portfólio Pessoal** | Vitrine web reunindo projetos de Front-End, Back-End e Cibersegurança. | `HTML` `CSS` `JavaScript` | [Site](https://richarddevib07.github.io/portfolio/) · [Código](https://github.com/richarddevib07/portfolio) |
 
 ---
 
+### `03` — STACK & FERRAMENTAS
+
+```txt
+FRONT-END    HTML5 · CSS3 · JavaScript
+BACK-END     Node.js · Python · SQL · APIs REST
+SEGURANÇA    Cibersegurança · Análise de Senhas · Diagnóstico de Redes
+AMBIENTE     Linux · Git · GitHub · VS Code · AWS (em estudo)
+```
+
+---
+
+### `04` — CONTATO
+
+| Canal | Endereço |
+| :--- | :--- |
+| **Portfólio** | [richarddevib07.github.io/portfolio](https://richarddevib07.github.io/portfolio/) |
+| **LinkedIn** | [linkedin.com/in/richard-manoel-743585433](https://www.linkedin.com/in/richard-manoel-743585433/) |
+| **Instagram** | [@r1ch.tech](https://instagram.com/r1ch.tech) |
+| **GitHub** | [@richarddevib07](https://github.com/richarddevib07) |
+
+<br>
+
 <div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=richarddevib07&label=Visualizações%20do%20perfil&color=0077FF&style=for-the-badge" />
-
-### volte sempre!
-
-*"A tecnologia transforma ideias em realidade."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,100:020024&height=100&section=footer" />
-
-</div>
-<div align="center">
-
-
+  <img src="./assets/footer.svg" width="100%" alt="Construindo com precisão — uma linha de código por vez." />
 </div>
