@@ -203,8 +203,7 @@ def build_line_graph(last_30: list[dict]) -> str:
         y_max = 4
         y_step = 1
     elif raw_max <= 12:
-        y_max = int(math.ceil(raw_max / 3.0) * 3)
-        y_step = max(2, y_max // 4)
+        y_step = int(math.ceil(raw_max / 4.0))
         y_max = y_step * 4
     else:
         y_step = int(math.ceil(raw_max / 5.0 / 5.0) * 5)
