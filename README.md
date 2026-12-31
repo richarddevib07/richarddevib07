@@ -51,7 +51,9 @@ AMBIENTE     Linux · Git · GitHub · VS Code · AWS (em estudo)
 ### `04` — ATIVIDADE
 
 <div align="center">
-  <img src="./assets/activity.svg" width="100%" alt="Atividade no GitHub — Calendário isométrico, sequência de commits e gráfico de contribuições" />
+  <img src="https://streak-stats.demolab.com/?user=richarddevib07&amp;locale=pt_BR&amp;background=1D1D1D&amp;border=2D2D2D&amp;border_radius=8&amp;stroke=2D2D2D&amp;ring=A3A3A3&amp;fire=F2F2F2&amp;currStreakNum=F2F2F2&amp;sideNums=F2F2F2&amp;currStreakLabel=F2F2F2&amp;sideLabels=F2F2F2&amp;dates=A3A3A3" alt="Sequência de contribuições no GitHub" />
+  <br />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=richarddevib07&amp;bg_color=1d1d1d&amp;color=f2f2f2&amp;line=a3a3a3&amp;point=f2f2f2&amp;area=true&amp;area_color=a3a3a3&amp;border_color=2d2d2d&amp;radius=8&amp;custom_title=Contribui%C3%A7%C3%B5es%20no%20GitHub" width="100%" alt="Gráfico de contribuições recentes no GitHub" />
 </div>
 
 ---
